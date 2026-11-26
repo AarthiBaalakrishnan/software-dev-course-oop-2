@@ -30,6 +30,65 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000604442796" />
+      <entry key="MS500" value="1.042510982544273" />
+      <entry key="S2" value="1.9268564377364428" />
+      <entry key="S5" value="3.1321754550682646" />
+      <entry key="S10" value="4.096550509913265" />
+      <entry key="S30" value="5.9251371367137935" />
+      <entry key="S60" value="7.543711972721576" />
+      <entry key="M2" value="11.26212318585931" />
+      <entry key="M5" value="23.632497882444873" />
+      <entry key="M10" value="36.25193589069102" />
+      <entry key="M15" value="42.83470279110305" />
+      <entry key="M30" value="51.229516686967465" />
+      <entry key="H1" value="56.275887596321006" />
+      <entry key="H2" value="59.047301013043445" />
+      <entry key="H4" value="60.50020132392194" />
+      <entry key="D1" value="61.74670744189646" />
+      <entry key="W1" value="61.96373297328399" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="2.6688302781830394E-164" />
+      <entry key="MS500" value="1.9286978272000487E-33" />
+      <entry key="S2" value="6.631313728939216E-9" />
+      <entry key="S5" value="5.636907328466315E-4" />
+      <entry key="S10" value="0.02848405412687507" />
+      <entry key="S30" value="0.4831593090327779" />
+      <entry key="S60" value="1.1057853271297322" />
+      <entry key="M2" value="1.8070025213019372" />
+      <entry key="M5" value="2.9012329624204334" />
+      <entry key="M10" value="3.886583924685186" />
+      <entry key="M15" value="4.411582255299303" />
+      <entry key="M30" value="5.096483372009683" />
+      <entry key="H1" value="5.516453073697755" />
+      <entry key="H2" value="5.7496390330255895" />
+      <entry key="H4" value="5.872586768099709" />
+      <entry key="D1" value="5.978446779993082" />
+      <entry key="W1" value="5.996913087802755" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="2.0674135239671655E-4" />
+      <entry key="MS500" value="0.21606197926671125" />
+      <entry key="S2" value="1.4384587250481051" />
+      <entry key="S5" value="2.689515584100791" />
+      <entry key="S10" value="3.752172433105916" />
+      <entry key="S30" value="6.143309647018291" />
+      <entry key="S60" value="8.35605366595619" />
+      <entry key="M2" value="12.7194353268365" />
+      <entry key="M5" value="26.217045053694786" />
+      <entry key="M10" value="39.908624924889196" />
+      <entry key="M15" value="47.06979154884596" />
+      <entry key="M30" value="56.22339138683337" />
+      <entry key="H1" value="61.736806333002455" />
+      <entry key="H2" value="64.76802218881551" />
+      <entry key="H4" value="66.35802889553464" />
+      <entry key="D1" value="67.72265153558574" />
+      <entry key="W1" value="67.96028747092652" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 5
 }</component>
@@ -44,10 +103,20 @@
     "JUnit.LemonadeStandTests.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
     "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/home/mikel/projects/java-new-curriculum/software-dev-course-oop-2/pom.xml"
+    "last_opened_file_path": "D:/LaunchCode/Assignment/software-dev-course-oop-2",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "to.speed.mode.migration.done": "true"
   }
 }]]></component>
   <component name="RunManager" selected="JUnit.All in software-dev-course-oop-2">
@@ -81,6 +150,14 @@
       </list>
     </recent_temporary>
   </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
+      </set>
+    </attachedChunks>
+  </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
@@ -91,5 +168,8 @@
       <updated>1738943620164</updated>
     </task>
     <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
   </component>
 </project>
